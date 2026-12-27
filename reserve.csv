@@ -1,0 +1,8 @@
+set,id,topology,R_ohm,L_H,C_F
+reserve,T41,R,23,0,0
+reserve,T42,R,910,0,0
+reserve,T43,R,33000,0,0
+reserve,T44,PC,15000,0,7.5e-9
+reserve,T45,SL,120,0.013,0
+reserve,T46,SC,23,0,1e-6
+reserve,T47,SLC,68,0.003,2.7e-6

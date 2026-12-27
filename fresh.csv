@@ -1,0 +1,9 @@
+set,id,topology,R_ohm,L_H,C_F
+fresh,N1,R,9.1,0,0
+fresh,N2,R,120,0,0
+fresh,N3,R,5100,0,0
+fresh,N4,R,150000,0,0
+fresh,N5,PC,82000,0,3.3e-11
+fresh,N6,SC,22,0,6.8e-8
+fresh,N7,SL,68,0.034,0
+fresh,N8,SLC,9,0.015,1.5e-6
